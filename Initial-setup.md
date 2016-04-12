@@ -2,4 +2,9 @@
 We recommend using Intellij 16 since this is our first choice IDE for development. You can download it [here](https://www.jetbrains.com/idea/download/)
 
 ### Download the project from Github
-You can clone the existing repository from github
+You can clone the existing repository from github by using the command git clone in your git bash and the repository link:
+
+`git clone https://github.com/Viergelenker/sopra.git`
+
+### Import the project into Intellij
+Open Intellij and click on "Import project". Select the build.gradle within the sopra repository you just cloned and activate the checkbox "Use auto-import". Also make sure "Use default gradle wrapper" is selected.
