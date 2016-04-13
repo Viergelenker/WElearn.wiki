@@ -7,5 +7,6 @@ This page will help you to download the sopra code onto your own computer and st
 ***
 ##### [How to run the application](https://github.com/Viergelenker/sopra/wiki/How-to-run-the-application)
 ***
-##### Display html pages
-Please checkout the [official spring guide](https://spring.io/guides/gs/serving-web-content/#scratch) on how to write a really simple controller in order to understand the function of it
+##### Understanding the way controller work
+Please checkout the [official spring guide](https://spring.io/guides/gs/serving-web-content/#scratch) on how to write a really simple controller in order to understand the function of it.
+***
