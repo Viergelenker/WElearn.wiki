@@ -5,11 +5,12 @@ The following wiki pages will help you to setup the project and deploy it on a l
 ##### [First time project setup](https://github.com/Viergelenker/sopra/wiki/Initial-setup)
 This page will help you to download the sopra code onto your own computer and start coding.
 ***
-##### [How to run the application](https://github.com/Viergelenker/sopra/wiki/How-to-run-the-application)
+##### [Running the application](https://github.com/Viergelenker/sopra/wiki/How-to-run-the-application)
+Learn how to start a local server and access the application via your webbrowser
 ***
 ##### Understanding the way controller work
 Please checkout the [official spring guide](https://spring.io/guides/gs/serving-web-content/#scratch) on how to write a really simple controller in order to understand the function of it.
 ***
-#### [Creating Websites]()
+##### [Creating Websites]()
 Get started on creating beautiful websites
 ***
