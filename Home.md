@@ -5,7 +5,7 @@ The following wiki pages will help you to setup the project and deploy it on a l
 ##### [First time project setup](https://github.com/Viergelenker/sopra/wiki/Initial-setup)
 This page will help you to download the sopra code onto your own computer and start coding.
 ***
-##### GitHib basics
+##### GitHub basics
 [This website](https://www.atlassian.com/git/tutorials/saving-changes) provides a pretty good tutorial on how git works
 ***
 ##### [Running the application](https://github.com/Viergelenker/sopra/wiki/How-to-run-the-application)
