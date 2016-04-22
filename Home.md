@@ -7,6 +7,7 @@ This page will help you to download the sopra code onto your own computer and st
 ***
 ##### GitHub basics
 [This website](https://www.atlassian.com/git/tutorials/saving-changes) provides a pretty good tutorial on how git works
+If you are having troubles with system files being tracked by git, try using `git update-index --assume-unchanged [path]`
 ***
 ##### [Running the application](https://github.com/Viergelenker/sopra/wiki/How-to-run-the-application)
 Learn how to start a local server and access the application via your webbrowser
