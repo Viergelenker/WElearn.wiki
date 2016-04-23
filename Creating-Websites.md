@@ -1,6 +1,6 @@
 #### Framework
 We are using [Bootstrap](http://getbootstrap.com/components/) for all our webpages.
-Please add `<div th:replace="fragments/header :: header"/>` within your <head> of any html file. The header fragments implements all the css and javascript Bootstrap files for more convenience.
+Please add `<div th:replace="fragments/header :: header"/>` within your `<head>` in any html file. The header fragments implements all the css and javascript Bootstrap files for more convenience.
 In Intellij you can download a Bootstrap 3 plugin for auto completion, which makes programming a lot easier and faster. ;)
 #### Java template engine
 In order to access the value of a java variable within a html page you need something like [Thymeleaf](http://www.thymeleaf.org/index.html).
