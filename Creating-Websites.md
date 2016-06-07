@@ -1,6 +1,6 @@
 #### Framework
 We are using [Foundation](http://foundation.zurb.com/sites/docs/grid.html) for all our webpages.  
-Please add `<div th:replace="fragments/header :: header"/>` within your `<head> </head>` in any html file. The header fragments implements all the Foundation css and javascript files for more convenience.  
+Please add `<div th:replace="fragments/navbar :: loggedIn"></div>` within your `<head> </head>` in any html file. The header fragment implements all the Foundation css and javascript files for more convenience.  
 #### Java template engine
 In order to access the value of a java variable within a html page you need something like [Thymeleaf](http://www.thymeleaf.org/index.html).  
 Please add `<html xmlns:th="http://www.thymeleaf.org">` above your `<head>` tag to use Thymeleaf in your html file.  
